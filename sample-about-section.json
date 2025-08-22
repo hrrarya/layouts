@@ -1,0 +1,74 @@
+{
+  "name": "About Section",
+  "category": "Content",
+  "thumbnail": "",
+  "content": {
+    "type": "section",
+    "attrs": {
+      "moduleId": "about-section",
+      "className": "about-section"
+    },
+    "children": [
+      {
+        "type": "row",
+        "attrs": {
+          "moduleId": "about-row"
+        },
+        "children": [
+          {
+            "type": "column",
+            "attrs": {
+              "moduleId": "about-column-1",
+              "className": "about-column"
+            },
+            "children": [
+              {
+                "type": "image",
+                "attrs": {
+                  "moduleId": "about-image",
+                  "className": "about-image",
+                  "imageUrl": "https://via.placeholder.com/400x300",
+                  "imageAlt": "About Us"
+                }
+              }
+            ]
+          },
+          {
+            "type": "column",
+            "attrs": {
+              "moduleId": "about-column-2",
+              "className": "about-column"
+            },
+            "children": [
+              {
+                "type": "text",
+                "attrs": {
+                  "moduleId": "about-title",
+                  "className": "about-title",
+                  "content": "<h2>About Our Company</h2>"
+                }
+              },
+              {
+                "type": "text",
+                "attrs": {
+                  "moduleId": "about-description",
+                  "className": "about-description",
+                  "content": "<p>We are passionate about delivering exceptional results for our clients. Our team of experts works tirelessly to create innovative solutions that drive success.</p>"
+                }
+              },
+              {
+                "type": "button",
+                "attrs": {
+                  "moduleId": "about-button",
+                  "className": "about-button",
+                  "buttonText": "Learn More",
+                  "buttonUrl": "#"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+} 

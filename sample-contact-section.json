@@ -1,0 +1,72 @@
+{
+  "name": "Contact Section",
+  "category": "Contact",
+  "thumbnail": "",
+  "content": {
+    "type": "section",
+    "attrs": {
+      "moduleId": "contact-section",
+      "className": "contact-section"
+    },
+    "children": [
+      {
+        "type": "row",
+        "attrs": {
+          "moduleId": "contact-row"
+        },
+        "children": [
+          {
+            "type": "column",
+            "attrs": {
+              "moduleId": "contact-column",
+              "className": "contact-column"
+            },
+            "children": [
+              {
+                "type": "text",
+                "attrs": {
+                  "moduleId": "contact-title",
+                  "className": "contact-title",
+                  "content": "<h2>Get In Touch</h2>"
+                }
+              },
+              {
+                "type": "text",
+                "attrs": {
+                  "moduleId": "contact-description",
+                  "className": "contact-description",
+                  "content": "<p>Ready to start your next project? Contact us today and let's discuss how we can help you achieve your goals.</p>"
+                }
+              },
+              {
+                "type": "contact-form",
+                "attrs": {
+                  "moduleId": "contact-form",
+                  "className": "contact-form",
+                  "formTitle": "Send us a message",
+                  "formFields": [
+                    {
+                      "type": "text",
+                      "label": "Name",
+                      "required": true
+                    },
+                    {
+                      "type": "email",
+                      "label": "Email",
+                      "required": true
+                    },
+                    {
+                      "type": "textarea",
+                      "label": "Message",
+                      "required": true
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+} 
